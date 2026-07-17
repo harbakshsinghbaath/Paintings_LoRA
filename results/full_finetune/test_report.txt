@@ -1,0 +1,17 @@
+Test Accuracy: 0.9091
+Test Macro-F1: 0.8994
+
+                     precision    recall  f1-score   support
+
+      gond painting       0.93      0.93      0.93        15
+  kalighat painting       0.97      0.92      0.94        37
+    kangra painting       0.91      0.77      0.83        13
+       kerala mural       1.00      0.93      0.96        14
+ madhubani painting       0.75      0.86      0.80        14
+mandana art drawing       1.00      0.95      0.98        21
+   pichwai painting       0.76      0.87      0.81        15
+     warli painting       0.88      1.00      0.93        14
+
+           accuracy                           0.91       143
+          macro avg       0.90      0.90      0.90       143
+       weighted avg       0.92      0.91      0.91       143

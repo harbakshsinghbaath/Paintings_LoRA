@@ -1,5 +1,5 @@
 {
-  "model": "openai/clip-vit-base-patch32",
+  "model": "openai/clip-vit-base-patch16",
   "num_classes": 8,
   "class_names": [
     "gond painting",
@@ -23,16 +23,16 @@
   },
   "results_per_template": {
     "a photo of {}": {
-      "accuracy": 0.580441640378549,
-      "macro_f1": 0.5065682863228247
+      "accuracy": 0.5993690851735016,
+      "macro_f1": 0.5005439729534347
     },
     "an example of {}": {
-      "accuracy": 0.6361724500525763,
-      "macro_f1": 0.5635916698630636
+      "accuracy": 0.6130389064143007,
+      "macro_f1": 0.5104353330240894
     },
     "artwork in the style of {}": {
-      "accuracy": 0.5909568874868559,
-      "macro_f1": 0.4995768827132374
+      "accuracy": 0.6182965299684543,
+      "macro_f1": 0.5302472324556864
     }
   }
 }
