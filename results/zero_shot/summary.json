@@ -1,0 +1,38 @@
+{
+  "model": "openai/clip-vit-base-patch32",
+  "num_classes": 8,
+  "class_names": [
+    "gond painting",
+    "kalighat painting",
+    "kangra painting",
+    "kerala mural",
+    "madhubani painting",
+    "mandana art drawing",
+    "pichwai painting",
+    "warli painting"
+  ],
+  "class_counts": {
+    "gond painting": 98,
+    "kalighat painting": 244,
+    "kangra painting": 87,
+    "kerala mural": 94,
+    "madhubani painting": 95,
+    "mandana art drawing": 140,
+    "pichwai painting": 96,
+    "warli painting": 97
+  },
+  "results_per_template": {
+    "a photo of {}": {
+      "accuracy": 0.580441640378549,
+      "macro_f1": 0.5065682863228247
+    },
+    "an example of {}": {
+      "accuracy": 0.6361724500525763,
+      "macro_f1": 0.5635916698630636
+    },
+    "artwork in the style of {}": {
+      "accuracy": 0.5909568874868559,
+      "macro_f1": 0.4995768827132374
+    }
+  }
+}

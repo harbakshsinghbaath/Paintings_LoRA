@@ -1,0 +1,18 @@
+Template: artwork in the style of {}
+Accuracy: 0.5910
+Macro-F1: 0.4996
+
+                     precision    recall  f1-score   support
+
+      gond painting       0.67      0.92      0.77        98
+  kalighat painting       0.77      0.75      0.76       244
+    kangra painting       0.42      0.97      0.59        87
+       kerala mural       0.60      0.40      0.48        94
+ madhubani painting       0.46      0.69      0.56        95
+mandana art drawing       0.89      0.06      0.11       140
+   pichwai painting       0.25      0.01      0.02        96
+     warli painting       0.56      0.94      0.70        97
+
+           accuracy                           0.59       951
+          macro avg       0.58      0.59      0.50       951
+       weighted avg       0.63      0.59      0.52       951
