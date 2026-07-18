@@ -5,6 +5,6 @@ data/
 *.webp
 *.gif
 *.bmp
-
+/venv
 *.pt
 *.pth
