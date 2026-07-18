@@ -1,2 +1,10 @@
-data
-results/full_finetune/best_model.pt
+data/
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.gif
+*.bmp
+
+*.pt
+*.pth
