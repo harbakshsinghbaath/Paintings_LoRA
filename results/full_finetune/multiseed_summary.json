@@ -1,0 +1,299 @@
+{
+  "aggregated": {
+    "model": "openai/clip-vit-base-patch16",
+    "method": "full_finetune",
+    "n_seeds": 3,
+    "seeds_used": [
+      42,
+      123,
+      2024
+    ],
+    "trainable_pct": 100.0,
+    "acc_mean": 0.9254079254079254,
+    "acc_std": 0.014557104891371589,
+    "acc_ci95": 0.03616185323456136,
+    "f1_mean": 0.9173189993863229,
+    "f1_std": 0.015498442994451767,
+    "train_time_mean_sec": 709.9118631680807,
+    "raw_accs": [
+      0.9090909090909091,
+      0.9370629370629371,
+      0.9300699300699301
+    ],
+    "raw_f1s": [
+      0.899439645438121,
+      0.9269282001079188,
+      0.925589152612929
+    ]
+  },
+  "all_individual_runs": [
+    {
+      "model": "openai/clip-vit-base-patch16",
+      "method": "full_finetune",
+      "train_seed": 42,
+      "num_classes": 8,
+      "class_names": [
+        "gond painting",
+        "kalighat painting",
+        "kangra painting",
+        "kerala mural",
+        "madhubani painting",
+        "mandana art drawing",
+        "pichwai painting",
+        "warli painting"
+      ],
+      "class_counts": {
+        "gond painting": 98,
+        "kalighat painting": 244,
+        "kangra painting": 87,
+        "kerala mural": 94,
+        "madhubani painting": 95,
+        "mandana art drawing": 140,
+        "pichwai painting": 96,
+        "warli painting": 97
+      },
+      "train_size": 665,
+      "val_size": 143,
+      "test_size": 143,
+      "total_params": 85805576,
+      "trainable_params": 85805576,
+      "trainable_pct": 100.0,
+      "best_val_loss": 0.13372815129431811,
+      "epochs_run": 11,
+      "total_train_time_sec": 713.6777052879333,
+      "peak_gpu_memory_mb": null,
+      "test_accuracy": 0.9090909090909091,
+      "test_macro_f1": 0.899439645438121,
+      "history": {
+        "train_loss": [
+          1.3044143343330326,
+          0.2814084276893085,
+          0.07219788932374545,
+          0.024985719598213534,
+          0.012606619804033211,
+          0.007302389827493886,
+          0.005165057146879739,
+          0.004406986468212497,
+          0.003558887506281971,
+          0.0029343418111758574,
+          0.002628997279527156
+        ],
+        "train_acc": [
+          0.606015037593985,
+          0.9443609022556391,
+          0.9909774436090225,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "val_loss": [
+          0.5984892745118041,
+          0.22268139951295787,
+          0.19191392474658006,
+          0.1653745776706642,
+          0.13944021211220667,
+          0.13459379330173238,
+          0.13372815129431811,
+          0.1371248575982514,
+          0.13831382078099083,
+          0.13764156312584044,
+          0.13588810144187688
+        ],
+        "val_acc": [
+          0.8811188811188811,
+          0.958041958041958,
+          0.951048951048951,
+          0.951048951048951,
+          0.965034965034965,
+          0.965034965034965,
+          0.972027972027972,
+          0.972027972027972,
+          0.972027972027972,
+          0.972027972027972,
+          0.972027972027972
+        ]
+      }
+    },
+    {
+      "model": "openai/clip-vit-base-patch16",
+      "method": "full_finetune",
+      "train_seed": 123,
+      "num_classes": 8,
+      "class_names": [
+        "gond painting",
+        "kalighat painting",
+        "kangra painting",
+        "kerala mural",
+        "madhubani painting",
+        "mandana art drawing",
+        "pichwai painting",
+        "warli painting"
+      ],
+      "class_counts": {
+        "gond painting": 98,
+        "kalighat painting": 244,
+        "kangra painting": 87,
+        "kerala mural": 94,
+        "madhubani painting": 95,
+        "mandana art drawing": 140,
+        "pichwai painting": 96,
+        "warli painting": 97
+      },
+      "train_size": 665,
+      "val_size": 143,
+      "test_size": 143,
+      "total_params": 85805576,
+      "trainable_params": 85805576,
+      "trainable_pct": 100.0,
+      "best_val_loss": 0.1287083975918643,
+      "epochs_run": 11,
+      "total_train_time_sec": 816.5114090442657,
+      "peak_gpu_memory_mb": null,
+      "test_accuracy": 0.9370629370629371,
+      "test_macro_f1": 0.9269282001079188,
+      "history": {
+        "train_loss": [
+          1.0837695431440397,
+          0.18000343881155315,
+          0.038865549024894724,
+          0.04315898465482812,
+          0.02954466369115096,
+          0.014911442579127344,
+          0.00802745985259351,
+          0.00763555788750151,
+          0.003972160297663028,
+          0.002245792187575279,
+          0.001874405528502749
+        ],
+        "train_acc": [
+          0.6992481203007519,
+          0.9609022556390977,
+          0.9969924812030075,
+          0.98796992481203,
+          0.9939849624060151,
+          0.9969924812030075,
+          0.9984962406015038,
+          0.9984962406015038,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "val_loss": [
+          0.39069732606827795,
+          0.18035875208727964,
+          0.1604813494152956,
+          0.22567666910745046,
+          0.17011790092174822,
+          0.13019918207522038,
+          0.1287083975918643,
+          0.15489216154063498,
+          0.15699229248753793,
+          0.15941319760534314,
+          0.1615174099594563
+        ],
+        "val_acc": [
+          0.9440559440559441,
+          0.958041958041958,
+          0.958041958041958,
+          0.9230769230769231,
+          0.951048951048951,
+          0.958041958041958,
+          0.965034965034965,
+          0.958041958041958,
+          0.951048951048951,
+          0.951048951048951,
+          0.951048951048951
+        ]
+      }
+    },
+    {
+      "model": "openai/clip-vit-base-patch16",
+      "method": "full_finetune",
+      "train_seed": 2024,
+      "num_classes": 8,
+      "class_names": [
+        "gond painting",
+        "kalighat painting",
+        "kangra painting",
+        "kerala mural",
+        "madhubani painting",
+        "mandana art drawing",
+        "pichwai painting",
+        "warli painting"
+      ],
+      "class_counts": {
+        "gond painting": 98,
+        "kalighat painting": 244,
+        "kangra painting": 87,
+        "kerala mural": 94,
+        "madhubani painting": 95,
+        "mandana art drawing": 140,
+        "pichwai painting": 96,
+        "warli painting": 97
+      },
+      "train_size": 665,
+      "val_size": 143,
+      "test_size": 143,
+      "total_params": 85805576,
+      "trainable_params": 85805576,
+      "trainable_pct": 100.0,
+      "best_val_loss": 0.15956226303860857,
+      "epochs_run": 9,
+      "total_train_time_sec": 599.5464751720428,
+      "peak_gpu_memory_mb": null,
+      "test_accuracy": 0.9300699300699301,
+      "test_macro_f1": 0.925589152612929,
+      "history": {
+        "train_loss": [
+          1.1945729909086586,
+          0.23678331650737533,
+          0.062811560794375,
+          0.022545012428348225,
+          0.012198543426741783,
+          0.006658890617913322,
+          0.004409169379439681,
+          0.0036526986859962904,
+          0.0029622622562530346
+        ],
+        "train_acc": [
+          0.643609022556391,
+          0.9503759398496241,
+          0.9924812030075187,
+          0.9969924812030075,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "val_loss": [
+          0.4543004740368236,
+          0.2405916662899764,
+          0.18453703101698335,
+          0.17445117620738237,
+          0.15956226303860857,
+          0.17494468463884366,
+          0.17297671693605143,
+          0.18060600403305535,
+          0.18619470610902025
+        ],
+        "val_acc": [
+          0.9020979020979021,
+          0.9230769230769231,
+          0.951048951048951,
+          0.9370629370629371,
+          0.951048951048951,
+          0.9440559440559441,
+          0.9440559440559441,
+          0.9440559440559441,
+          0.9440559440559441
+        ]
+      }
+    }
+  ]
+}

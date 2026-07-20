@@ -1,0 +1,96 @@
+{
+  "model": "openai/clip-vit-base-patch16",
+  "method": "lora",
+  "lora_rank": 16,
+  "lora_alpha": 32,
+  "lora_dropout": 0.1,
+  "lora_target_modules": [
+    "q_proj",
+    "k_proj",
+    "v_proj",
+    "out_proj"
+  ],
+  "num_classes": 8,
+  "class_names": [
+    "gond painting",
+    "kalighat painting",
+    "kangra painting",
+    "kerala mural",
+    "madhubani painting",
+    "mandana art drawing",
+    "pichwai painting",
+    "warli painting"
+  ],
+  "class_counts": {
+    "gond painting": 98,
+    "kalighat painting": 244,
+    "kangra painting": 87,
+    "kerala mural": 94,
+    "madhubani painting": 95,
+    "mandana art drawing": 140,
+    "pichwai painting": 96,
+    "warli painting": 97
+  },
+  "train_size": 665,
+  "val_size": 143,
+  "test_size": 143,
+  "total_params": 86985224,
+  "trainable_params": 1185800,
+  "trainable_pct": 1.3632200337841287,
+  "best_val_loss": 0.1211779923601584,
+  "epochs_run": 10,
+  "total_train_time_sec": 532.2874398231506,
+  "peak_gpu_memory_mb": null,
+  "test_accuracy": 0.9300699300699301,
+  "test_macro_f1": 0.9236171193829644,
+  "history": {
+    "train_loss": [
+      1.357153664674974,
+      0.34109840595856644,
+      0.10907014270025985,
+      0.035928310614947535,
+      0.028808646513275186,
+      0.008466298663218443,
+      0.004225532538292552,
+      0.0025030847600332105,
+      0.0020736788921198227,
+      0.001693620615729824
+    ],
+    "train_acc": [
+      0.5699248120300752,
+      0.9097744360902256,
+      0.9639097744360903,
+      0.9924812030075187,
+      0.9924812030075187,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "val_loss": [
+      0.6185829093406251,
+      0.22496553984555331,
+      0.15486467884970712,
+      0.14818445072099046,
+      0.15428518542980815,
+      0.1211779923601584,
+      0.13287947899368885,
+      0.1316974506993498,
+      0.13178323059492594,
+      0.13587752861863042
+    ],
+    "val_acc": [
+      0.8531468531468531,
+      0.951048951048951,
+      0.972027972027972,
+      0.958041958041958,
+      0.965034965034965,
+      0.965034965034965,
+      0.958041958041958,
+      0.965034965034965,
+      0.965034965034965,
+      0.958041958041958
+    ]
+  }
+}

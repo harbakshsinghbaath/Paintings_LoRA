@@ -1,0 +1,84 @@
+{
+  "model": "openai/clip-vit-base-patch16",
+  "method": "full_finetune",
+  "train_seed": 2024,
+  "num_classes": 8,
+  "class_names": [
+    "gond painting",
+    "kalighat painting",
+    "kangra painting",
+    "kerala mural",
+    "madhubani painting",
+    "mandana art drawing",
+    "pichwai painting",
+    "warli painting"
+  ],
+  "class_counts": {
+    "gond painting": 98,
+    "kalighat painting": 244,
+    "kangra painting": 87,
+    "kerala mural": 94,
+    "madhubani painting": 95,
+    "mandana art drawing": 140,
+    "pichwai painting": 96,
+    "warli painting": 97
+  },
+  "train_size": 665,
+  "val_size": 143,
+  "test_size": 143,
+  "total_params": 85805576,
+  "trainable_params": 85805576,
+  "trainable_pct": 100.0,
+  "best_val_loss": 0.15956226303860857,
+  "epochs_run": 9,
+  "total_train_time_sec": 599.5464751720428,
+  "peak_gpu_memory_mb": null,
+  "test_accuracy": 0.9300699300699301,
+  "test_macro_f1": 0.925589152612929,
+  "history": {
+    "train_loss": [
+      1.1945729909086586,
+      0.23678331650737533,
+      0.062811560794375,
+      0.022545012428348225,
+      0.012198543426741783,
+      0.006658890617913322,
+      0.004409169379439681,
+      0.0036526986859962904,
+      0.0029622622562530346
+    ],
+    "train_acc": [
+      0.643609022556391,
+      0.9503759398496241,
+      0.9924812030075187,
+      0.9969924812030075,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "val_loss": [
+      0.4543004740368236,
+      0.2405916662899764,
+      0.18453703101698335,
+      0.17445117620738237,
+      0.15956226303860857,
+      0.17494468463884366,
+      0.17297671693605143,
+      0.18060600403305535,
+      0.18619470610902025
+    ],
+    "val_acc": [
+      0.9020979020979021,
+      0.9230769230769231,
+      0.951048951048951,
+      0.9370629370629371,
+      0.951048951048951,
+      0.9440559440559441,
+      0.9440559440559441,
+      0.9440559440559441,
+      0.9440559440559441
+    ]
+  }
+}

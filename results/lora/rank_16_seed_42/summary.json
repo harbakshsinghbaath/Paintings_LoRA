@@ -1,0 +1,97 @@
+{
+  "model": "openai/clip-vit-base-patch16",
+  "method": "lora",
+  "lora_rank": 16,
+  "train_seed": 42,
+  "lora_alpha": 32,
+  "lora_dropout": 0.1,
+  "lora_target_modules": [
+    "q_proj",
+    "k_proj",
+    "v_proj",
+    "out_proj"
+  ],
+  "num_classes": 8,
+  "class_names": [
+    "gond painting",
+    "kalighat painting",
+    "kangra painting",
+    "kerala mural",
+    "madhubani painting",
+    "mandana art drawing",
+    "pichwai painting",
+    "warli painting"
+  ],
+  "class_counts": {
+    "gond painting": 98,
+    "kalighat painting": 244,
+    "kangra painting": 87,
+    "kerala mural": 94,
+    "madhubani painting": 95,
+    "mandana art drawing": 140,
+    "pichwai painting": 96,
+    "warli painting": 97
+  },
+  "train_size": 665,
+  "val_size": 143,
+  "test_size": 143,
+  "total_params": 86985224,
+  "trainable_params": 1185800,
+  "trainable_pct": 1.3632200337841287,
+  "best_val_loss": 0.12947506259579758,
+  "epochs_run": 10,
+  "total_train_time_sec": 568.2829539775848,
+  "peak_gpu_memory_mb": null,
+  "test_accuracy": 0.9370629370629371,
+  "test_macro_f1": 0.9331409289067739,
+  "history": {
+    "train_loss": [
+      1.421253598274145,
+      0.32781583465131603,
+      0.11197449092130016,
+      0.04382808985734792,
+      0.010504973145495904,
+      0.004925920342312272,
+      0.0035366974834044624,
+      0.02447003652166603,
+      0.008247271161946587,
+      0.009542956842543712
+    ],
+    "train_acc": [
+      0.5503759398496241,
+      0.9157894736842105,
+      0.9744360902255639,
+      0.9954887218045113,
+      0.9984962406015038,
+      1.0,
+      1.0,
+      0.9939849624060151,
+      0.9984962406015038,
+      0.9984962406015038
+    ],
+    "val_loss": [
+      0.611995105976825,
+      0.23912073515511892,
+      0.2154610880188175,
+      0.14250142004835856,
+      0.13910668098426365,
+      0.12947506259579758,
+      0.1482515285065124,
+      0.219806292100803,
+      0.1374957649187035,
+      0.1369132826795111
+    ],
+    "val_acc": [
+      0.8671328671328671,
+      0.9370629370629371,
+      0.9370629370629371,
+      0.958041958041958,
+      0.958041958041958,
+      0.972027972027972,
+      0.965034965034965,
+      0.958041958041958,
+      0.958041958041958,
+      0.958041958041958
+    ]
+  }
+}

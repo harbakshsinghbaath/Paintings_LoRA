@@ -1,0 +1,97 @@
+{
+  "model": "openai/clip-vit-base-patch16",
+  "method": "lora",
+  "lora_rank": 4,
+  "train_seed": 2024,
+  "lora_alpha": 8,
+  "lora_dropout": 0.1,
+  "lora_target_modules": [
+    "q_proj",
+    "k_proj",
+    "v_proj",
+    "out_proj"
+  ],
+  "num_classes": 8,
+  "class_names": [
+    "gond painting",
+    "kalighat painting",
+    "kangra painting",
+    "kerala mural",
+    "madhubani painting",
+    "mandana art drawing",
+    "pichwai painting",
+    "warli painting"
+  ],
+  "class_counts": {
+    "gond painting": 98,
+    "kalighat painting": 244,
+    "kangra painting": 87,
+    "kerala mural": 94,
+    "madhubani painting": 95,
+    "mandana art drawing": 140,
+    "pichwai painting": 96,
+    "warli painting": 97
+  },
+  "train_size": 665,
+  "val_size": 143,
+  "test_size": 143,
+  "total_params": 86100488,
+  "trainable_params": 301064,
+  "trainable_pct": 0.34966584626094105,
+  "best_val_loss": 0.1769791350706474,
+  "epochs_run": 10,
+  "total_train_time_sec": 504.12907814979553,
+  "peak_gpu_memory_mb": null,
+  "test_accuracy": 0.9230769230769231,
+  "test_macro_f1": 0.9184561840774474,
+  "history": {
+    "train_loss": [
+      1.6950754210464936,
+      0.7275715173635268,
+      0.3117409053377639,
+      0.16061443556520275,
+      0.09190299026948169,
+      0.04621470920405442,
+      0.022465212096957336,
+      0.01493505300407795,
+      0.015248180028135168,
+      0.008502971697458648
+    ],
+    "train_acc": [
+      0.4631578947368421,
+      0.8526315789473684,
+      0.9233082706766917,
+      0.9503759398496241,
+      0.9819548872180451,
+      0.9939849624060151,
+      0.9984962406015038,
+      0.9984962406015038,
+      0.9984962406015038,
+      1.0
+    ],
+    "val_loss": [
+      1.1143477163114748,
+      0.45276981133681077,
+      0.24451673739439958,
+      0.2322890910652134,
+      0.18810105782288772,
+      0.1769791350706474,
+      0.1817929254962014,
+      0.20960847356102683,
+      0.19312353630165954,
+      0.20337896684666615
+    ],
+    "val_acc": [
+      0.7272727272727273,
+      0.9020979020979021,
+      0.9300699300699301,
+      0.951048951048951,
+      0.951048951048951,
+      0.951048951048951,
+      0.9440559440559441,
+      0.9370629370629371,
+      0.951048951048951,
+      0.9440559440559441
+    ]
+  }
+}
